@@ -7,12 +7,15 @@
 
 <head>
   <meta charset="UTF-8">
+
   <link rel="apple-touch-icon" sizes="76x76" href="/img/page.png">
   <link rel="icon" href="/img/page.jpg">
+  
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   
-  <meta name="theme-color" content="#2f4154">
+  <meta name="theme-color" content="#2c2925">
   <meta name="author" content="jinzhuzhechi">
   <meta name="keywords" content="">
   
@@ -33,7 +36,7 @@
 <meta property="og:image" content="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_9028.jpg">
 <meta property="og:image" content="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_8523.jpg">
 <meta property="article:published_time" content="2026-09-01T02:45:42.000Z">
-<meta property="article:modified_time" content="2026-11-02T05:54:25.334Z">
+<meta property="article:modified_time" content="2026-11-22T10:57:12.097Z">
 <meta property="article:author" content="jinzhuzhechi">
 <meta property="article:tag" content="杂">
 <meta name="twitter:card" content="summary_large_image">
@@ -60,7 +63,7 @@
 <!-- 主题依赖的图标库，不要自行修改 -->
 <!-- Do not modify the link that theme dependent icons -->
 
-<link rel="stylesheet" href="//at.alicdn.com/t/font_1749284_hj8rtnfg7um.css">
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
 
 
 
@@ -81,13 +84,16 @@
 <link rel="stylesheet" href="/css/xhs/iconfont.css">
 <link rel="stylesheet" href="/css/blogdrop-indent.css">
 <link rel="stylesheet" href="/css/blogdrop-layout.css">
+<link rel="stylesheet" href="/css/blogdrop-sections.css">
+<link rel="stylesheet" href="/css/blogdrop-archive.css">
+<link rel="stylesheet" href="/css/blogdrop-theme.css">
 
 
 
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"jinzhuzhechi.github.io","root":"/","version":"1.9.2","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":null,"gtag":null,"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true}},"search_path":"/local-search.xml"};
+    var CONFIG = {"hostname":"jinzhuzhechi.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#cc4e2c","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":false,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":null,"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null},"gtag":null,"woyaola":null,"cnzz":null},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -109,13 +115,14 @@
   
 
   
-
+    
   
 
 
 
+
   
-<meta name="generator" content="Hexo 6.2.0"></head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
 
 <body>
@@ -137,7 +144,7 @@
       <div class="animated-icon"><span></span><span></span><span></span></div>
     </button>
 
-    <!-- Collapsible content -->
+    <!-- Collapsible content (desktop) -->
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav ml-auto text-center">
         
@@ -146,9 +153,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/">
+              <a class="nav-link" href="/" target="_self">
                 <i class="iconfont icon-home-fill"></i>
-                首页
+                <span>首页</span>
               </a>
             </li>
           
@@ -158,9 +165,33 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/archives/">
+              <a class="nav-link" href="/monthly/" target="_self">
+                <i class="iconfont icon-date-fill"></i>
+                <span>岁月</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/essay/" target="_self">
+                <i class="iconfont icon-articles"></i>
+                <span>杂谈</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
                 <i class="iconfont icon-archive-fill"></i>
-                归档
+                <span>归档</span>
               </a>
             </li>
           
@@ -170,33 +201,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/categories/">
-                <i class="iconfont icon-category-fill"></i>
-                分类
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/tags/">
-                <i class="iconfont icon-tags-fill"></i>
-                标签
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/about/">
+              <a class="nav-link" href="/about/" target="_self">
                 <i class="iconfont icon-user-fill"></i>
-                关于
+                <span>关于</span>
               </a>
             </li>
           
@@ -204,21 +211,125 @@
         
           <li class="nav-item" id="search-btn">
             <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
-              &nbsp;<i class="iconfont icon-search"></i>&nbsp;
+              <i class="iconfont icon-search"></i>
             </a>
           </li>
           
         
         
           <li class="nav-item" id="color-toggle-btn">
-            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">&nbsp;<i
-                class="iconfont icon-dark" id="color-toggle-icon"></i>&nbsp;</a>
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
           </li>
         
       </ul>
     </div>
   </div>
 </nav>
+
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-home-fill"></i>
+                  <span>首页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/monthly/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-date-fill"></i>
+                  <span>岁月</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/essay/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-articles"></i>
+                  <span>杂谈</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-user-fill"></i>
+                  <span>关于</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
 
   
 
@@ -276,6 +387,7 @@
           <span id="busuanzi_value_page_pv"></span> 次
         </span>
         
+
       
     
   </div>
@@ -288,6 +400,8 @@
     </div>
   </div>
 </div>
+
+
 
 </div>
 
@@ -308,37 +422,36 @@
       <div class="container nopadding-x-md" id="board-ctn">
         <div id="board">
           <article class="post-content mx-auto">
-            <!-- SEO header -->
-            <h1 style="display: none">宁夏游记</h1>
+            <h1 id="seo-header">宁夏游记</h1>
             
             
               <div class="markdown-body">
                 
                 <p class="bd-indent">在飞机上往下看，银川是突然出现的绿洲。</p>
 <p class="bd-indent">生命与文明就这样静静地依偎在黄河的臂弯里</p>
-<h1>鼓楼</h1>
+<h1 id="鼓楼">鼓楼</h1>
 <p class="bd-indent">晚上宿在了银川鼓楼附近，旁边有老城区的商业街，作为晚饭后的消遣，逛上一逛。</p>
 <p class="bd-indent">在还没有往里进的时候，喧嚷的人声就已经撞了过来。大街的入口处是形形色色的手机直播，唠嗑的，唱歌的（呕哑嘲哳难为听，没有一句在调上），跳舞的，从银川鼓楼上传到网络。而再往里走，于我是曾只在网络上才能看到的各种小摊小贩就走进了现实，古风摇，丢瓶子保龄，手写1～300数字，手工辣条，批发小商品……五光十色的，信息逐渐令大脑进入过载，陷入一种无端的亢奋。</p>
 <p class="bd-indent">这条街上各个年龄段的人都有，道中央的流动摊位以年轻人为主，摊子的内容是互联网中下沉的样态。道两旁是传统的商铺，这个点已经几乎没了生意，店主们依旧守着昏黄的灯火。<img src="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_8315.jpg" srcset="/img/loading.gif" lazyload/><br>
 走出商业街，街口是街头三十元按摩，十几人围一大片地，做着没本钱的生意。交谈中得知这是三十年前开始的地方特色，我同行的友人掐指一算，那会正值国企的下岗潮。以及，为这个街头按摩做背景的，是蹲成一排抽着烟把玩手机的“精神小妹”。<img src="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_8323.jpg" srcset="/img/loading.gif" lazyload/><br>
 如何解决不平衡不充分的发展，这是一个问题。</p>
-<h1>贺兰山</h1>
+<h1 id="贺兰山">贺兰山</h1>
 <p class="bd-indent">很短几天的行程里，我无数次的驱车朝同一座贺兰山驶去。有晴空万里，有小雨淅沥，有水汽团成巨大的云下的阴晴不定。贺兰山就在太阳，雨水和云的交织下变化万千，却又难掩西北石头山粗粝苍凉的底色。贺兰山脉真切是我想象中的西北模样。</p>
-<h1>腾格里沙漠与五湖穿越</h1>
+<h1 id="腾格里沙漠与五湖穿越">腾格里沙漠与五湖穿越</h1>
 <p class="bd-indent">流动的云令沙丘晦明变化，掠过的风扬起坡头的沙，道道漫卷。坐着越野车在沙丘中上下翻腾，四周都是一模一样的黄沙，渐渐失去方向。</p>
 <p class="bd-indent">然后一片绿色突兀现眼前，一片湖与丰茂的草闯入视野。几片湖固执的镶嵌在诺大的沙漠离，让人不得不叹服生命的奇迹。<br>
 <img src="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_8658.jpg" srcset="/img/loading.gif" lazyload/></p>
-<h1>博物馆和西夏陵遗址</h1>
+<h1 id="博物馆和西夏陵遗址">博物馆和西夏陵遗址</h1>
 <p class="bd-indent">乏善可陈，是旅途比较无聊的部分。宁夏给我的印象是既没有令人震颤的历史，也没有流淌至今的文明。博物馆里并没有令人眼前一亮的文明的结晶，大地上也不曾伫立什么令人震颤的建筑。西夏陵墓群就是贺兰山的“城外土馒头，馅草在城里。一人吃一个，莫嫌没滋味。”整个西夏文明被成吉思汗灭了个彻底，当然即使在被灭之前似乎也不是特别繁荣的文明。<img src="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_8719.jpg" srcset="/img/loading.gif" lazyload/><br>
 这其实就解释了宁夏为什么存在感如此低，它在中华民族为主体的叙事中始终是边缘地带，以至于我是机缘巧合才琢磨来这里玩。</p>
-<h1>葡萄酒庄</h1>
+<h1 id="葡萄酒庄">葡萄酒庄</h1>
 <p class="bd-indent">喜闻乐见的计划外行程。在乡道上和前后的大运搏斗一番后，来到了贺兰县的一个可以夜宿的葡萄酒庄。</p>
 <p class="bd-indent">晚饭很好吃，甜丝丝的荷兰豆，脆脆的木耳，喷香的核桃仁炒成一盘时蔬，停不下筷子；逛庄园时看到了头冠鲜红的溜达鸡，当即决定加的炒鸡，混着粉糯的土豆和新熟的板栗香到不行；以及非常有特点的蛋黄酱牛排，也令人放不下刀叉。是能记很久的一顿饭～<img src="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_8807.jpg" srcset="/img/loading.gif" lazyload/><br>
 晚饭是在一个二层的露台吃的，霞光踏着迷蒙的水汽从落日落到人间，笼在四周，一时不知道是该举起相机还是静静享受这个时刻。<img src="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_8868.jpg" srcset="/img/loading.gif" lazyload/><br>
 晚饭后，留下没喝完的酒和新泡的薄荷水，打开电脑播一部老套的电影，等待繁星出现。电影播着播着，夜深了深了，云淡了淡了，星星眨吧眨吧眼睛出来了。于是在生平第一次认出北斗七星和北极星后，心满意足的睡去了。宁静的夏天。<img src="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_9009.jpg" srcset="/img/loading.gif" lazyload/><br>
 早起看日出。起得稍晚了些，匆匆赶到露台，擦去椅子上清晨的薄露，安然坐下。葡萄院和远方的林，笼罩在一片薄雾当中，更远处的天际线不是渐变，而层层分明的淡彩色。起初四面八方的鸡鸣，狗叫，喵呜，鸟啼让早晨更加幽静。随后柴油机械的轰隆声盖过了所有，劳工已经在为葡萄园丰收前做最后的打理。至于日出，只是无数个日出中很朴素的一个，我怀念日出前的晓色时分。<br>
 <img src="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_9028.jpg" srcset="/img/loading.gif" lazyload/></p>
-<h1>结语</h1>
+<h1 id="结语">结语</h1>
 <p class="bd-indent">一点点的运气加持，一路上天气不像预报里的那样阴雨连绵，反而是天朗气清，衬得风景壮阔的很，令无数中学时代读过的句子和许多电影里的画面在脑海里翻腾，让这些风景都似是久别重逢，我享受这种感觉。<img src="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/DSC_8523.jpg" srcset="/img/loading.gif" lazyload/><br>
 以及感谢我的好朋友lwz百忙中抽出时间和我一同完成这样好的旅行。</p>
 
@@ -374,7 +487,7 @@
     <div class="post-meta">
       <i class="iconfont icon-tags"></i>
       
-        <a href="/tags/%E6%9D%82/">#杂</a>
+        <a href="/tags/%E6%9D%82/" class="print-no-link">#杂</a>
       
     </div>
   
@@ -403,21 +516,23 @@
         </div>
       
       
-      <div class="license-meta-item">
-        <div>许可协议</div>
-        <div>
-          
+      
+        <div class="license-meta-item">
+          <div>许可协议</div>
+          <div>
             
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                    <i class="iconfont icon-cc-by"></i>
+                  </span>
+                </a>
+              
             
-              <a target="_blank" href="https://creativecommons.org/licenses/by/4.0/">
-              <span class="hint--top hint--rounded" aria-label="BY - 署名">
-                <i class="iconfont icon-by"></i>
-              </span>
-              </a>
-            
-          
+          </div>
         </div>
-      </div>
+      
     </div>
     <div class="license-icon iconfont"></div>
   </div>
@@ -451,8 +566,10 @@
             </div>
 
             
-  <article id="comments" lazyload>
-    
+  
+  
+    <article id="comments" lazyload>
+      
     <div id="giscus" class="giscus"></div>
     <script type="text/javascript">
       Fluid.utils.loadComments('#giscus', function() {
@@ -489,7 +606,8 @@
     <noscript>Please enable JavaScript to view the comments</noscript>
 
 
-  </article>
+    </article>
+  
 
 
           </article>
@@ -501,7 +619,10 @@
       
   <aside class="sidebar" style="margin-left: -1rem">
     <div id="toc">
-  <p class="toc-header"><i class="iconfont icon-list"></i>&nbsp;目录</p>
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
   <div class="toc-body" id="toc-body"></div>
 </div>
 
@@ -605,10 +726,11 @@
       </span>
     
     
-  
-</div>
 
   
+
+</div>
+
   
   
 </div>
@@ -629,7 +751,7 @@
   </script>
 
 
-<script  src="https://lib.baomitu.com/jquery/3.6.0/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
 <script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
 <script  src="/js/events.js" ></script>
 <script  src="/js/plugins.js" ></script>
@@ -662,40 +784,116 @@
 
   
 <script>
-  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.18.2/tocbot.min.js', function() {
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
     var toc = jQuery('#toc');
     if (toc.length === 0 || !window.tocbot) { return; }
     var boardCtn = jQuery('#board-ctn');
     var boardTop = boardCtn.offset().top;
 
-    window.tocbot.init({
+    function isExpandAllEnabled() {
+      return CONFIG.toc && CONFIG.toc.expand_all === true;
+    }
+    function expandAllToc() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .tocbot-is-collapsed').removeClass('tocbot-is-collapsed');
+    }
+    function updateTocToggle($li, $childList) {
+      var $toggle = $li.children('.toc-toggle');
+      if ($toggle.length === 0) { return; }
+      var collapsed = $childList.hasClass('tocbot-is-collapsed');
+      $toggle
+        .toggleClass('toc-toggle-collapsed', collapsed)
+        .toggleClass('toc-toggle-expanded', !collapsed);
+    }
+    function bindTocToggle() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .toc-list-item').each(function() {
+        var $li = jQuery(this);
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) {
+          if ($li.children('.toc-toggle').length === 0) {
+            $li.prepend('<span class="toc-toggle toc-toggle-placeholder" aria-hidden="true">›</span>');
+          }
+          return;
+        }
+
+        if ($li.children('.toc-toggle').length === 0) {
+          $li.prepend('<span class="toc-toggle toc-toggle-expanded" aria-hidden="true">›</span>');
+        }
+        updateTocToggle($li, $childList);
+      });
+      jQuery('#toc-body').off('click.tocToggle').on('click.tocToggle', '.toc-toggle', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var $li = jQuery(this).parent('.toc-list-item');
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) { return; }
+        $childList.toggleClass('tocbot-is-collapsed');
+        updateTocToggle($li, $childList);
+      });
+      if (!window.__tocToggleObserver) {
+        window.__tocToggleObserver = new MutationObserver(function(mutations) {
+          mutations.forEach(function(mutation) {
+            if (mutation.type !== 'attributes' || mutation.attributeName !== 'class') { return; }
+            var $list = jQuery(mutation.target);
+            var $li = $list.parent('.toc-list-item');
+            if ($li.length === 0) { return; }
+            updateTocToggle($li, $list);
+          });
+        });
+        jQuery('#toc-body ol').each(function() {
+          window.__tocToggleObserver.observe(this, { attributes: true });
+        });
+      }
+    }
+    var tocConfig = Object.assign({
       tocSelector     : '#toc-body',
       contentSelector : '.markdown-body',
-      headingSelector : CONFIG.toc.headingSelector || 'h1,h2,h3,h4,h5,h6',
       linkClass       : 'tocbot-link',
       activeLinkClass : 'tocbot-active-link',
       listClass       : 'tocbot-list',
       isCollapsedClass: 'tocbot-is-collapsed',
       collapsibleClass: 'tocbot-is-collapsible',
-      collapseDepth   : CONFIG.toc.collapseDepth || 0,
       scrollSmooth    : true,
-      headingsOffset  : -boardTop
-    });
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc);
+    if (isExpandAllEnabled()) {
+      tocConfig.collapseDepth = 6;
+    }
+    window.tocbot.init(tocConfig);
     if (toc.find('.toc-list-item').length > 0) {
       toc.css('visibility', 'visible');
     }
+    expandAllToc();
+    bindTocToggle();
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+        expandAllToc();
+        bindTocToggle();
+      }
+    });
   });
 </script>
 
 
-  <script src=https://lib.baomitu.com/clipboard.js/2.0.10/clipboard.min.js></script>
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
 
   <script>Fluid.plugins.codeWidget();</script>
 
 
   
 <script>
-  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/4.3.1/anchor.min.js', function() {
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/5.0.0/anchor.min.js', function() {
     window.anchors.options = {
       placement: CONFIG.anchorjs.placement,
       visible  : CONFIG.anchorjs.visible
@@ -712,6 +910,21 @@
       window.anchors.options.class = 'anchorjs-link-left';
     }
     window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
   });
 </script>
 
@@ -726,6 +939,8 @@
 
   <script>Fluid.plugins.imageCaption();</script>
 
+  <script defer src="/js/openkounter.js" ></script>
+
   <script  src="/js/local-search.js" ></script>
 
   <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" ></script>
@@ -736,6 +951,7 @@
   
 <script src="/js/busuanzi-fix.js"></script>
 <script src="/js/blogdrop-image-layout.js"></script>
+<script src="/js/blogdrop-archive.js"></script>
 
 
 

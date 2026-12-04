@@ -8,13 +8,13 @@
   display: block;
   max-width: 50%;
   height: auto;
-  margin: 1.4em auto;
+  margin: 1em auto;
 }
 
 #board .markdown-body .bd-img-grid {
   display: grid;
   gap: 10px;
-  margin: 1.4em 0;
+  margin: 1.2em 0;
   align-items: start;
 }
 #board .markdown-body .bd-img-grid.cols-2 {

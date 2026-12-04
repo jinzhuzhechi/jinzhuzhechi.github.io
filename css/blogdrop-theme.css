@@ -1,0 +1,406 @@
+/*
+ * BlogDrop 阅读风格同步（暖纸感 / 墨黑 + 楷体排版）
+ * 字体、字号、行距、段距、标题层次与配色均对齐 BlogDrop 编辑器。
+ */
+
+:root {
+  --bd-font-serif: "Kaiti SC", "STKaiti", "KaiTi_GB2312", "楷体_GB2312", "KaiTi",
+    "楷体", "Songti SC", "Noto Serif SC", serif;
+  --bd-font-mono: "SF Mono", Menlo, Monaco, "Cascadia Code", "Liberation Mono", monospace;
+
+  --bd-surface-2: #f5f3ed;
+  --bd-code-bg: #f3f1eb;
+  --bd-text-2: #514f4a;
+  --bd-text-3: #7d7a72;
+  --bd-accent-soft: #f9ebe6;
+  --bd-shadow-board: 0 10px 28px rgba(25, 22, 18, 0.08), 0 2px 6px rgba(25, 22, 18, 0.04);
+
+  --highlight-bg-color: var(--bd-code-bg);
+  --inlinecode-bg-color: var(--bd-code-bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-user-color-scheme]) {
+    --bd-surface-2: #24272f;
+    --bd-code-bg: #22252d;
+    --bd-text-2: #b4b2ac;
+    --bd-text-3: #83817c;
+    --bd-accent-soft: #2b1c16;
+    --bd-shadow-board: 0 12px 32px rgba(0, 0, 0, 0.45);
+
+    --highlight-bg-color: var(--bd-code-bg);
+    --inlinecode-bg-color: var(--bd-code-bg);
+  }
+}
+
+@media not print {
+  [data-user-color-scheme="dark"] {
+    --bd-surface-2: #24272f;
+    --bd-code-bg: #22252d;
+    --bd-text-2: #b4b2ac;
+    --bd-text-3: #83817c;
+    --bd-accent-soft: #2b1c16;
+    --bd-shadow-board: 0 12px 32px rgba(0, 0, 0, 0.45);
+
+    --highlight-bg-color: var(--bd-code-bg);
+    --inlinecode-bg-color: var(--bd-code-bg);
+  }
+}
+
+::selection {
+  background: color-mix(in srgb, var(--post-link-color) 22%, transparent);
+}
+
+body {
+  text-rendering: optimizeLegibility;
+}
+
+/* 主阅读面板：柔和暖纸质感，替代默认偏重的深灰阴影 */
+#board {
+  border: 1px solid var(--line-color);
+  border-radius: 0.75rem;
+  box-shadow: var(--bd-shadow-board);
+  -webkit-box-shadow: var(--bd-shadow-board);
+}
+
+/* 文章栏宽与留白对齐 BlogDrop .editor-wrap（820px 容器 / 左右 48px 内边距 ≈ 724px 正文宽） */
+#board .post-content {
+  max-width: 820px;
+  padding-left: 48px;
+  padding-right: 48px;
+}
+
+/* ------------------------------------------------------------
+   文章正文排版（对齐 BlogDrop .vditor-reset）
+   针对楷体视觉字面偏小、行框偏高的特性做精细校准
+   ------------------------------------------------------------ */
+#board .markdown-body:not(.bd-section-intro) {
+  font-family: var(--bd-font-serif);
+  font-size: 20px;
+  line-height: 1.58;
+  letter-spacing: 0.015em;
+  color: var(--post-text-color);
+}
+
+#board .markdown-body:not(.bd-section-intro) p {
+  margin: 0 0 0.55em;
+  line-height: 1.58;
+}
+
+#board .markdown-body:not(.bd-section-intro) > p:first-child {
+  margin-top: 0;
+}
+
+/* 标题层级与紧凑间距 */
+#board .markdown-body:not(.bd-section-intro) h1,
+#board .markdown-body:not(.bd-section-intro) h2,
+#board .markdown-body:not(.bd-section-intro) h3,
+#board .markdown-body:not(.bd-section-intro) h4,
+#board .markdown-body:not(.bd-section-intro) h5,
+#board .markdown-body:not(.bd-section-intro) h6 {
+  font-family: var(--bd-font-serif);
+  font-weight: 700;
+  color: var(--post-heading-color);
+  line-height: 1.35;
+  margin: 0.48em 0 0.08em;
+  padding-bottom: 0;
+  border-bottom: none;
+  letter-spacing: 0.005em;
+}
+
+#board .markdown-body:not(.bd-section-intro) > h1:first-child,
+#board .markdown-body:not(.bd-section-intro) > h2:first-child,
+#board .markdown-body:not(.bd-section-intro) > h3:first-child,
+#board .markdown-body:not(.bd-section-intro) > h4:first-child {
+  margin-top: 0.1em;
+}
+
+#board .markdown-body:not(.bd-section-intro) h1 {
+  font-size: 1.52em;
+  margin-top: 0.8em;
+}
+
+#board .markdown-body:not(.bd-section-intro) h2 {
+  font-size: 1.32em;
+}
+
+#board .markdown-body:not(.bd-section-intro) h3 {
+  font-size: 1.16em;
+}
+
+#board .markdown-body:not(.bd-section-intro) h4 {
+  font-size: 1.06em;
+}
+
+#board .markdown-body:not(.bd-section-intro) h5,
+#board .markdown-body:not(.bd-section-intro) h6 {
+  font-size: 1em;
+  color: var(--bd-text-2);
+}
+
+/* 正文链接：柿子橙 + 柔和下划线 */
+#board .markdown-body:not(.bd-section-intro) a:not(.anchorjs-link):not(.fancybox):not(.btn) {
+  color: var(--post-link-color);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--post-link-color) 30%, transparent);
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+#board .markdown-body:not(.bd-section-intro) a:not(.anchorjs-link):not(.fancybox):not(.btn):hover {
+  color: var(--link-hover-color);
+  border-bottom-color: var(--post-link-color);
+  text-decoration: none;
+}
+
+/* 引用块：暖纸浅底 + 柿子橙调左边框 */
+#board .markdown-body:not(.bd-section-intro) blockquote {
+  margin: 0.85em 0;
+  padding: 10px 16px;
+  border-left: 3px solid color-mix(in srgb, var(--post-link-color) 45%, var(--line-color));
+  border-radius: 0 10px 10px 0;
+  background: var(--bd-surface-2);
+  color: var(--bd-text-2);
+}
+
+#board .markdown-body:not(.bd-section-intro) blockquote p {
+  margin: 0.25em 0;
+}
+
+/* 行内代码与代码块 */
+#board .markdown-body:not(.bd-section-intro) :not(pre) > code {
+  font-family: var(--bd-font-mono);
+  font-size: 0.8em;
+  padding: 2px 5px;
+  border-radius: 5px;
+  background: var(--bd-code-bg);
+  color: color-mix(in srgb, var(--post-link-color) 70%, var(--post-text-color));
+}
+
+#board .markdown-body:not(.bd-section-intro) .code-wrapper,
+#board .markdown-body:not(.bd-section-intro) figure.highlight {
+  margin: 0.9em 0;
+  border-radius: 10px;
+  border: 1px solid var(--line-color);
+  overflow: hidden;
+  background: var(--bd-code-bg);
+}
+
+#board .markdown-body:not(.bd-section-intro) .code-wrapper pre,
+#board .markdown-body:not(.bd-section-intro) figure.highlight pre {
+  font-family: var(--bd-font-mono);
+  font-size: 13.5px !important;
+  line-height: 1.6;
+  background: var(--bd-code-bg);
+}
+
+#board .markdown-body:not(.bd-section-intro) > pre {
+  margin: 0.9em 0;
+  padding: 13px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--line-color);
+  background: var(--bd-code-bg);
+  font-family: var(--bd-font-mono);
+  font-size: 13.5px !important;
+  line-height: 1.6;
+}
+
+/* 分隔线 */
+#board .markdown-body:not(.bd-section-intro) hr {
+  margin: 1.5em 0;
+  border: none;
+  border-top: 1px solid var(--line-color);
+}
+
+/* 图片：全栏宽、8px 圆角、轻阴影，与 BlogDrop 一致（保留竖图 .bd-portrait 和并排网格规则） */
+#board .markdown-body:not(.bd-section-intro) p > img:not(.bd-portrait),
+#board .markdown-body:not(.bd-section-intro) p > a > img:not(.bd-portrait),
+#board .markdown-body:not(.bd-section-intro) figure > img:not(.bd-portrait),
+#board .markdown-body:not(.bd-section-intro) figure > a > img:not(.bd-portrait) {
+  max-width: 100%;
+  margin: 0.75em auto;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+#board .markdown-body:not(.bd-section-intro) img.bd-portrait {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+#board .markdown-body:not(.bd-section-intro) a.fancybox {
+  text-indent: 0;
+}
+
+#board .markdown-body:not(.bd-section-intro) figcaption.image-caption {
+  font-size: 0.78em;
+  color: var(--bd-text-3);
+  opacity: 0.9;
+  margin: -0.35em auto 1.1em;
+  text-indent: 0;
+}
+
+/* 表格 */
+#board .markdown-body:not(.bd-section-intro) table {
+  margin: 1em 0;
+  border-collapse: collapse;
+  font-size: 0.92em;
+}
+
+#board .markdown-body:not(.bd-section-intro) table th,
+#board .markdown-body:not(.bd-section-intro) table td {
+  padding: 7px 12px;
+  border: 1px solid var(--line-color);
+}
+
+#board .markdown-body:not(.bd-section-intro) table th {
+  background: var(--bd-surface-2);
+  font-weight: 600;
+}
+
+#board .markdown-body:not(.bd-section-intro) table tr {
+  background: transparent;
+}
+
+#board .markdown-body:not(.bd-section-intro) table tr:nth-child(2n) {
+  background: color-mix(in srgb, var(--bd-surface-2) 60%, transparent);
+}
+
+/* 列表 */
+#board .markdown-body:not(.bd-section-intro) ul,
+#board .markdown-body:not(.bd-section-intro) ol {
+  margin: 0.4em 0 0.65em;
+  padding-left: 1.5em;
+}
+
+#board .markdown-body:not(.bd-section-intro) li {
+  margin: 0.2em 0;
+}
+
+#board .markdown-body:not(.bd-section-intro) li::marker {
+  color: var(--bd-text-3);
+}
+
+/* ------------------------------------------------------------
+   站点其余页面在楷体下的字号与暖纸细节协调
+   ------------------------------------------------------------ */
+
+/* 版权框：改为暖纸次级底色 */
+.license-box {
+  background-color: var(--bd-surface-2);
+  border: 1px solid var(--line-color);
+  border-radius: 10px;
+}
+
+/* 首页卡片：楷体视觉字面偏小，摘要与标题略微放大以保持舒适阅读 */
+.index-header {
+  font-size: 1.6rem;
+  line-height: 1.38;
+  letter-spacing: 0.01em;
+}
+
+.index-excerpt {
+  font-size: 1.05rem;
+  height: calc(1.62rem * 3);
+}
+
+.index-excerpt__noimg {
+  height: auto;
+  max-height: calc(1.62rem * 3);
+}
+
+.index-excerpt > div,
+.index-excerpt > .index-excerpt-body,
+.index-excerpt .index-excerpt-body,
+.index-excerpt-body > p {
+  line-height: 1.62rem;
+}
+
+.index-btm {
+  font-size: 0.92rem;
+}
+
+/* 岁月 / 杂谈页：微调楷体字号 */
+.bd-section-intro {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--bd-text-2);
+}
+
+#board .bd-section-intro p.bd-indent {
+  text-indent: 0;
+}
+
+.bd-entry-title {
+  font-size: 1.2rem;
+}
+
+.bd-entry-excerpt {
+  font-size: 0.98rem;
+  line-height: 1.62;
+}
+
+/* 归档页：微调楷体字号 */
+.bd-archive-title {
+  font-size: 1.08rem;
+}
+
+.bd-archive-count {
+  font-size: 1rem;
+}
+
+.bd-archive-tab {
+  font-size: 0.94rem;
+}
+
+/* 导航栏在楷体下略增字号，更清晰 */
+.navbar {
+  font-size: 0.96rem;
+}
+
+/* 侧边目录 */
+.tocbot-list a {
+  font-size: 1rem;
+}
+
+.tocbot-list ol a {
+  font-size: 0.92rem;
+}
+
+/* 移动端适配 */
+@media (max-width: 767px) {
+  #board .post-content {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  #board .markdown-body:not(.bd-section-intro) {
+    font-size: 18.5px;
+  }
+
+  .index-header {
+    font-size: 1.35rem;
+  }
+
+  .index-excerpt {
+    font-size: 1rem;
+    max-height: calc(1.55rem * 3);
+  }
+
+  .index-excerpt > div,
+  .index-excerpt > .index-excerpt-body,
+  .index-excerpt .index-excerpt-body,
+  .index-excerpt-body > p {
+    line-height: 1.55rem;
+  }
+}
+
+@media (max-width: 424px) {
+  #board .post-content {
+    padding-left: 1.125rem;
+    padding-right: 1.125rem;
+  }
+
+  #board .markdown-body:not(.bd-section-intro) {
+    font-size: 18px;
+  }
+}

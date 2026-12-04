@@ -1,0 +1,353 @@
+/*
+ * 岁月 / 杂谈 两个内容页
+ * 与主题共用 CSS 变量，自动适配浅色 / 深色模式。
+ */
+
+.bd-section {
+  padding-bottom: 1rem;
+}
+
+.bd-section-head {
+  margin-bottom: 1.5rem;
+}
+
+.bd-section-kicker {
+  margin: 0 0 0.35rem;
+  color: var(--sec-text-color);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.bd-section-title {
+  margin: 0;
+  color: var(--post-heading-color);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+}
+
+.bd-section-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.2rem;
+  margin-top: 0.65rem;
+  color: var(--sec-text-color);
+  font-size: 0.86rem;
+}
+
+.bd-section-stats strong {
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.bd-section-intro {
+  margin: 1.2rem 0 2rem;
+  padding: 0.15rem 0 0.15rem 0.9rem;
+  border-left: 3px solid var(--link-hover-color);
+  color: var(--sec-text-color);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.bd-section-intro > :first-child {
+  margin-top: 0;
+}
+
+.bd-section-intro > :last-child {
+  margin-bottom: 0;
+}
+
+/* 年份快捷跳转 */
+.bd-year-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1.1rem;
+}
+
+.bd-year-nav a {
+  padding: 0.12rem 0.6rem;
+  border: 1px solid var(--line-color);
+  border-radius: 999px;
+  color: var(--sec-text-color);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.bd-year-nav a:hover {
+  border-color: var(--link-hover-color);
+  color: var(--link-hover-color);
+  text-decoration: none;
+}
+
+/* 年份分组 */
+.bd-year {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+  margin: 2rem 0 0.55rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--line-color);
+  scroll-margin-top: 5rem;
+}
+
+.bd-year-label {
+  color: var(--text-color);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.bd-year-count {
+  color: var(--sec-text-color);
+  font-size: 0.78rem;
+}
+
+/* 条目时间线 */
+.bd-year-entries {
+  position: relative;
+}
+
+.bd-year-entries::before {
+  content: '';
+  position: absolute;
+  top: 0.95rem;
+  bottom: 0.95rem;
+  left: 3.55rem;
+  width: 1px;
+  background: var(--scrollbar-color);
+  opacity: 0.45;
+}
+
+.bd-entry {
+  position: relative;
+  display: flex;
+  gap: 1.3rem;
+  padding: 0.85rem 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.bd-entry:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.bd-entry::before {
+  content: '';
+  position: absolute;
+  top: 1.25rem;
+  left: 3.46rem;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid var(--scrollbar-color);
+  border-radius: 50%;
+  background: var(--board-bg-color);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.bd-entry:hover::before {
+  border-color: var(--link-hover-color);
+  background: var(--link-hover-color);
+}
+
+.bd-entry-date {
+  flex: 0 0 2.6rem;
+  padding-top: 0.12rem;
+  color: var(--sec-text-color);
+  line-height: 1.15;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.bd-entry-month {
+  display: block;
+  color: var(--text-color);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.bd-entry-day {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+.bd-entry-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0.08rem 0 0.85rem;
+  border-bottom: 1px dashed var(--line-color);
+}
+
+.bd-entry:last-child .bd-entry-main {
+  padding-bottom: 0.2rem;
+  border-bottom: 0;
+}
+
+.bd-entry-title {
+  margin: 0 0 0.28rem;
+  color: var(--text-color);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.45;
+  transition: color 0.2s ease;
+}
+
+.bd-entry:hover .bd-entry-title {
+  color: var(--link-hover-color);
+}
+
+.bd-entry-excerpt {
+  display: -webkit-box;
+  margin: 0 0 0.45rem;
+  overflow: hidden;
+  color: var(--sec-text-color);
+  font-size: 0.88rem;
+  line-height: 1.7;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.bd-section-monthly .bd-entry-excerpt {
+  -webkit-line-clamp: 1;
+}
+
+/* 岁月的标题里已经带了月份，不再重复显示发布日期 */
+.bd-section-monthly .bd-entry-date {
+  display: none;
+}
+
+.bd-section-monthly .bd-entry {
+  padding-left: 1.5rem;
+}
+
+.bd-section-monthly .bd-year-entries::before {
+  left: 0.55rem;
+}
+
+.bd-section-monthly .bd-entry::before {
+  left: 0.46rem;
+}
+
+.bd-entry-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.5rem;
+}
+
+.bd-badge {
+  display: inline-block;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background: var(--button-hover-bg-color);
+  color: var(--sec-text-color);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.bd-badge-annual {
+  background: color-mix(in srgb, var(--link-hover-color) 12%, transparent);
+  color: var(--link-hover-color);
+}
+
+.bd-empty {
+  padding: 3rem 0;
+  color: var(--sec-text-color);
+  text-align: center;
+}
+
+/* 首页没有置顶文章时的空状态 */
+.bd-index-empty {
+  padding: 3.5rem 1rem;
+  color: var(--sec-text-color);
+  text-align: center;
+}
+
+.bd-index-empty-title {
+  margin-bottom: 0.55rem;
+  color: var(--text-color);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.bd-index-empty-tip {
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.bd-index-empty-tip code {
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  background: var(--inlinecode-bg-color);
+  color: var(--post-text-color);
+}
+
+.bd-index-empty-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.bd-index-empty-links a {
+  padding: 0.3rem 0.95rem;
+  border: 1px solid var(--line-color);
+  border-radius: 999px;
+  color: var(--text-color);
+  font-size: 0.88rem;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.bd-index-empty-links a:hover {
+  border-color: var(--link-hover-color);
+  color: var(--link-hover-color);
+  text-decoration: none;
+}
+
+@media (max-width: 767px) {
+  .bd-section-title {
+    font-size: 1.6rem;
+  }
+
+  .bd-section-intro {
+    margin-bottom: 1.4rem;
+    font-size: 0.9rem;
+  }
+
+  .bd-year {
+    margin-top: 1.5rem;
+  }
+
+  .bd-year-entries::before,
+  .bd-entry::before {
+    display: none;
+  }
+
+  .bd-entry {
+    gap: 0.9rem;
+  }
+
+  .bd-entry-date {
+    flex-basis: 2.2rem;
+  }
+
+  .bd-entry-title {
+    font-size: 1rem;
+  }
+
+  .bd-entry-excerpt {
+    font-size: 0.84rem;
+    -webkit-line-clamp: 2;
+  }
+
+  .bd-section-monthly .bd-entry {
+    padding-left: 0;
+  }
+}
