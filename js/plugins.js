@@ -30,6 +30,38 @@ Fluid.plugins = {
     });
   },
 
+  typingMulti: function(texts) {
+    if (!Array.isArray(texts)) { return; }
+
+    var container = document.querySelector('.bd-slogan-multi');
+    if (!container) { return; }
+
+    // 同步三行逐字浮现 + 向心聚拢：按各自字数归一化延迟，保证三行同时起笔、同时落笔
+    var totalSpreadMs = 900;
+    texts.forEach(function(line, idx) {
+      var el = document.getElementById('subtitle-' + idx);
+      if (!el) { return; }
+      var chars = Array.from(String(line));
+      var frag = document.createDocumentFragment();
+      var denom = Math.max(1, chars.length - 1);
+      chars.forEach(function(ch, cIdx) {
+        var span = document.createElement('span');
+        span.className = 'bd-slogan-char';
+        span.textContent = ch;
+        span.style.setProperty('--bd-delay', Math.round((cIdx / denom) * totalSpreadMs) + 'ms');
+        frag.appendChild(span);
+      });
+      el.textContent = '';
+      el.appendChild(frag);
+    });
+
+    window.requestAnimationFrame(function() {
+      window.requestAnimationFrame(function() {
+        container.classList.add('is-revealed');
+      });
+    });
+  },
+
   fancyBox: function(selector) {
     if (!CONFIG.image_zoom.enable || !('fancybox' in jQuery)) { return; }
 

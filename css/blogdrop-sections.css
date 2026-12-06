@@ -257,6 +257,83 @@
   color: var(--link-hover-color);
 }
 
+/* 每年默认显示前 3 篇，其余折叠进 details */
+.bd-section-more {
+  margin: 0.25rem 0 0.4rem;
+}
+
+.bd-section-more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: 3.9rem;
+  padding: 0.25rem 0.7rem 0.25rem 0.35rem;
+  border-radius: 999px;
+  color: var(--sec-text-color);
+  font-size: 0.9rem;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.bd-section-monthly .bd-section-more summary {
+  margin-left: 1.5rem;
+}
+
+.bd-section-more summary::-webkit-details-marker {
+  display: none;
+}
+
+.bd-section-more summary::before {
+  content: '+';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.1rem;
+  height: 1.1rem;
+  border: 1px solid var(--line-color);
+  border-radius: 50%;
+  font-size: 0.78rem;
+  line-height: 1;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.bd-section-more[open] summary::before {
+  content: '−';
+}
+
+.bd-section-more summary:hover,
+.bd-section-more[open] summary {
+  color: var(--link-hover-color);
+}
+
+.bd-section-more summary:hover {
+  background: var(--link-hover-bg-color);
+}
+
+.bd-section-more summary:hover::before,
+.bd-section-more[open] summary::before {
+  border-color: var(--link-hover-color);
+}
+
+.bd-section-more-open {
+  display: none;
+}
+
+.bd-section-more[open] .bd-section-more-open {
+  display: inline;
+}
+
+.bd-section-more[open] .bd-section-more-closed {
+  display: none;
+}
+
+.bd-year-entries-more {
+  margin-top: 0.15rem;
+  border-top: 1px dashed var(--line-color);
+}
+
 .bd-empty {
   padding: 3rem 0;
   color: var(--sec-text-color);
@@ -349,5 +426,13 @@
 
   .bd-section-monthly .bd-entry {
     padding-left: 0;
+  }
+
+  .bd-section-more summary {
+    margin-left: 3.1rem;
+  }
+
+  .bd-section-monthly .bd-section-more summary {
+    margin-left: 0;
   }
 }

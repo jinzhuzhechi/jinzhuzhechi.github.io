@@ -65,6 +65,7 @@
 <link rel="stylesheet" href="/css/blogdrop-layout.css">
 <link rel="stylesheet" href="/css/blogdrop-sections.css">
 <link rel="stylesheet" href="/css/blogdrop-archive.css">
+<link rel="stylesheet" href="/css/blogdrop-home.css">
 <link rel="stylesheet" href="/css/blogdrop-theme.css">
 
 
@@ -72,7 +73,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"jinzhuzhechi.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#cc4e2c","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":false,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":null,"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null},"gtag":null,"woyaola":null,"cnzz":null},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"jinzhuzhechi.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":65,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#cc4e2c","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":false,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":null,"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null},"gtag":null,"woyaola":null,"cnzz":null},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -159,6 +160,18 @@
               <a class="nav-link" href="/essay/" target="_self">
                 <i class="iconfont icon-articles"></i>
                 <span>杂谈</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/reading/" target="_self">
+                <i class="iconfont icon-books"></i>
+                <span>书摘</span>
               </a>
             </li>
           
@@ -260,6 +273,20 @@
           
           
             <div class="col-4 mobile-grid-cell">
+              <a href="/reading/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-books"></i>
+                  <span>书摘</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
               <a href="/archives/" target="_self">
                 <div class="mobile-grid-item">
                   <i class="iconfont icon-archive-fill"></i>
@@ -317,11 +344,13 @@
   <div class="full-bg-img">
     <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
       <div class="banner-text text-center fade-in-up">
-        <div class="h2">
-          
-            <span id="subtitle" data-typed-text="以时为序，以类相分"></span>
-          
-        </div>
+        
+          <div class="h2">
+            
+              <span id="subtitle" data-typed-text="以时为序，以类相分"></span>
+            
+          </div>
+        
 
         
       </div>
@@ -750,7 +779,7 @@
       <div class="bd-archive-group">
         <h2 class="bd-archive-group-label">新体验</h2>
         <span class="bd-archive-section">岁月</span>
-        <span class="bd-archive-group-count">6 篇</span>
+        <span class="bd-archive-group-count">5 篇</span>
       </div>
       <div class="bd-archive-list">
         
@@ -760,15 +789,15 @@
 </a>
 
         
-          <a class="bd-archive-item" href="/posts/40031/">
-  <time class="bd-archive-date" datetime="2026-01-30">26.01.30</time>
-  <span class="bd-archive-title">杭州余杭基层调研</span>
-</a>
-
-        
           <a class="bd-archive-item" href="/posts/1375/">
   <time class="bd-archive-date" datetime="2026-01-29">26.01.29</time>
   <span class="bd-archive-title">夜店一探</span>
+</a>
+
+        
+          <a class="bd-archive-item" href="/posts/56211/">
+  <time class="bd-archive-date" datetime="2025-12-01">25.12.01</time>
+  <span class="bd-archive-title">记在北京的第一秋</span>
 </a>
 
         
@@ -776,16 +805,10 @@
       
         <details class="bd-archive-more">
           <summary>
-            <span class="bd-archive-more-closed">展开其余 3 篇</span>
+            <span class="bd-archive-more-closed">展开其余 2 篇</span>
             <span class="bd-archive-more-open">收起</span>
           </summary>
           <div class="bd-archive-list">
-            
-              <a class="bd-archive-item" href="/posts/56211/">
-  <time class="bd-archive-date" datetime="2025-12-01">25.12.01</time>
-  <span class="bd-archive-title">记在北京的第一秋</span>
-</a>
-
             
               <a class="bd-archive-item" href="/posts/3736/">
   <time class="bd-archive-date" datetime="2025-06-21">25.06.21</time>
@@ -807,7 +830,7 @@
       <div class="bd-archive-group">
         <h2 class="bd-archive-group-label">读书</h2>
         <span class="bd-archive-section">杂谈</span>
-        <span class="bd-archive-group-count">8 篇</span>
+        <span class="bd-archive-group-count">3 篇</span>
       </div>
       <div class="bd-archive-list">
         
@@ -831,30 +854,86 @@
         
       </div>
       
+    
+      
+      <div class="bd-archive-group">
+        <h2 class="bd-archive-group-label">学习</h2>
+        <span class="bd-archive-section">杂谈</span>
+        <span class="bd-archive-group-count">4 篇</span>
+      </div>
+      <div class="bd-archive-list">
+        
+          <a class="bd-archive-item" href="/posts/40031/">
+  <time class="bd-archive-date" datetime="2026-01-30">26.01.30</time>
+  <span class="bd-archive-title">杭州余杭基层调研</span>
+</a>
+
+        
+          <a class="bd-archive-item" href="/posts/64488/">
+  <time class="bd-archive-date" datetime="2024-09-30">24.09.30</time>
+  <span class="bd-archive-title">保研tips</span>
+</a>
+
+        
+          <a class="bd-archive-item" href="/posts/23646/">
+  <time class="bd-archive-date" datetime="2022-09-28">22.09.28</time>
+  <span class="bd-archive-title">看代码框架的碎碎念</span>
+</a>
+
+        
+      </div>
+      
         <details class="bd-archive-more">
           <summary>
-            <span class="bd-archive-more-closed">展开其余 5 篇</span>
+            <span class="bd-archive-more-closed">展开其余 1 篇</span>
             <span class="bd-archive-more-open">收起</span>
           </summary>
           <div class="bd-archive-list">
             
-              <a class="bd-archive-item" href="/posts/7530/">
+              <a class="bd-archive-item" href="/posts/57019/">
+  <time class="bd-archive-date" datetime="2022-09-02">22.09.02</time>
+  <span class="bd-archive-title">简单记录一下本博客的搭建过程</span>
+</a>
+
+            
+          </div>
+        </details>
+      
+    
+      
+      <div class="bd-archive-group">
+        <h2 class="bd-archive-group-label">摘抄</h2>
+        <span class="bd-archive-section">书摘</span>
+        <span class="bd-archive-group-count">5 篇</span>
+      </div>
+      <div class="bd-archive-list">
+        
+          <a class="bd-archive-item" href="/posts/7530/">
   <time class="bd-archive-date" datetime="2024-07-20">24.07.20</time>
   <span class="bd-archive-title">22年小点合集</span>
 </a>
 
-            
-              <a class="bd-archive-item" href="/posts/34457/">
+        
+          <a class="bd-archive-item" href="/posts/34457/">
   <time class="bd-archive-date" datetime="2023-07-02">23.07.02</time>
   <span class="bd-archive-title">23上半年读书摘录</span>
 </a>
 
-            
-              <a class="bd-archive-item" href="/posts/50696/">
+        
+          <a class="bd-archive-item" href="/posts/50696/">
   <time class="bd-archive-date" datetime="2023-07-02">23.07.02</time>
   <span class="bd-archive-title">烟霞里</span>
 </a>
 
+        
+      </div>
+      
+        <details class="bd-archive-more">
+          <summary>
+            <span class="bd-archive-more-closed">展开其余 2 篇</span>
+            <span class="bd-archive-more-open">收起</span>
+          </summary>
+          <div class="bd-archive-list">
             
               <a class="bd-archive-item" href="/posts/32682/">
   <time class="bd-archive-date" datetime="2022-11-21">22.11.21</time>
@@ -870,35 +949,6 @@
             
           </div>
         </details>
-      
-    
-      
-      <div class="bd-archive-group">
-        <h2 class="bd-archive-group-label">学习</h2>
-        <span class="bd-archive-section">杂谈</span>
-        <span class="bd-archive-group-count">3 篇</span>
-      </div>
-      <div class="bd-archive-list">
-        
-          <a class="bd-archive-item" href="/posts/64488/">
-  <time class="bd-archive-date" datetime="2024-09-30">24.09.30</time>
-  <span class="bd-archive-title">保研tips</span>
-</a>
-
-        
-          <a class="bd-archive-item" href="/posts/23646/">
-  <time class="bd-archive-date" datetime="2022-09-28">22.09.28</time>
-  <span class="bd-archive-title">看代码框架的碎碎念</span>
-</a>
-
-        
-          <a class="bd-archive-item" href="/posts/57019/">
-  <time class="bd-archive-date" datetime="2022-09-02">22.09.02</time>
-  <span class="bd-archive-title">简单记录一下本博客的搭建过程</span>
-</a>
-
-        
-      </div>
       
     
   </div>
@@ -1527,6 +1577,7 @@
   <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
   <script>
     (function (window, document) {
+      
       var typing = Fluid.plugins.typing;
       var subtitle = document.getElementById('subtitle');
       if (!subtitle || !typing) {

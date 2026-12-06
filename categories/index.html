@@ -65,6 +65,7 @@
 <link rel="stylesheet" href="/css/blogdrop-layout.css">
 <link rel="stylesheet" href="/css/blogdrop-sections.css">
 <link rel="stylesheet" href="/css/blogdrop-archive.css">
+<link rel="stylesheet" href="/css/blogdrop-home.css">
 <link rel="stylesheet" href="/css/blogdrop-theme.css">
 
 
@@ -72,7 +73,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"jinzhuzhechi.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#cc4e2c","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":false,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":null,"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null},"gtag":null,"woyaola":null,"cnzz":null},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"jinzhuzhechi.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":65,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#cc4e2c","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":false,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":null,"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null},"gtag":null,"woyaola":null,"cnzz":null},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -159,6 +160,18 @@
               <a class="nav-link" href="/essay/" target="_self">
                 <i class="iconfont icon-articles"></i>
                 <span>杂谈</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/reading/" target="_self">
+                <i class="iconfont icon-books"></i>
+                <span>书摘</span>
               </a>
             </li>
           
@@ -260,6 +273,20 @@
           
           
             <div class="col-4 mobile-grid-cell">
+              <a href="/reading/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-books"></i>
+                  <span>书摘</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
               <a href="/archives/" target="_self">
                 <div class="mobile-grid-item">
                   <i class="iconfont icon-archive-fill"></i>
@@ -317,11 +344,13 @@
   <div class="full-bg-img">
     <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
       <div class="banner-text text-center fade-in-up">
-        <div class="h2">
-          
-            <span id="subtitle" data-typed-text="分类"></span>
-          
-        </div>
+        
+          <div class="h2">
+            
+              <span id="subtitle" data-typed-text="分类"></span>
+            
+          </div>
+        
 
         
       </div>
@@ -618,22 +647,22 @@
     
     <div class="category row nomargin-x">
       <a class="category-item collapsed
-          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="读书"
-        id="heading-a25661f0fb2a8205e2ed2a41411a31b4" role="tab" data-toggle="collapse" href="#collapse-a25661f0fb2a8205e2ed2a41411a31b4"
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="新体验"
+        id="heading-1131403bd7676ba2b444843d601c4683" role="tab" data-toggle="collapse" href="#collapse-1131403bd7676ba2b444843d601c4683"
         aria-expanded="false"
       >
-        读书
+        新体验
         <span class="list-group-count"></span>
         <i class="iconfont icon-arrowright"></i>
       </a>
       
-        <a href="/categories/%E8%AF%BB%E4%B9%A6/" class="category-count col-2 col-md-1 col-xm-1">
+        <a href="/categories/%E6%96%B0%E4%BD%93%E9%AA%8C/" class="category-count col-2 col-md-1 col-xm-1">
           <i class="iconfont icon-articles"></i>
-          <span>8</span>
+          <span>5</span>
         </a>
       
-      <div class="category-collapse collapse " id="collapse-a25661f0fb2a8205e2ed2a41411a31b4"
-           role="tabpanel" aria-labelledby="heading-a25661f0fb2a8205e2ed2a41411a31b4">
+      <div class="category-collapse collapse " id="collapse-1131403bd7676ba2b444843d601c4683"
+           role="tabpanel" aria-labelledby="heading-1131403bd7676ba2b444843d601c4683">
         
         
           
@@ -642,30 +671,81 @@
     
       
       
-        <a href="/posts/20521/" title="靖国神社、神风特攻队与被压缩的生死选择"
+        <a href="/posts/19131/" title="横店一日游"
            class="list-group-item list-group-item-action
            ">
-          <span class="category-post">靖国神社、神风特攻队与被压缩的生死选择</span>
+          <span class="category-post">横店一日游</span>
         </a>
       
     
       
       
-        <a href="/posts/32568/" title="天皇是怎样被放到日本中央的：明治国家与“日本人”的制造"
+        <a href="/posts/1375/" title="夜店一探"
            class="list-group-item list-group-item-action
            ">
-          <span class="category-post">天皇是怎样被放到日本中央的：明治国家与“日本人”的制造</span>
+          <span class="category-post">夜店一探</span>
         </a>
       
     
       
       
-        <a href="/posts/23944/" title="樱花与日本：一朵花如何成为一个国家"
+        <a href="/posts/56211/" title="记在北京的第一秋"
            class="list-group-item list-group-item-action
            ">
-          <span class="category-post">樱花与日本：一朵花如何成为一个国家</span>
+          <span class="category-post">记在北京的第一秋</span>
         </a>
       
+    
+      
+      
+        <a href="/posts/3736/" title="北上"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">北上</span>
+        </a>
+      
+    
+      
+      
+        <a href="/posts/61011/" title="工创赛记录"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">工创赛记录</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category row nomargin-x">
+      <a class="category-item collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="摘抄"
+        id="heading-4409663a36469b117636f56d7ea5d953" role="tab" data-toggle="collapse" href="#collapse-4409663a36469b117636f56d7ea5d953"
+        aria-expanded="false"
+      >
+        摘抄
+        <span class="list-group-count"></span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+        <a href="/categories/%E6%91%98%E6%8A%84/" class="category-count col-2 col-md-1 col-xm-1">
+          <i class="iconfont icon-articles"></i>
+          <span>5</span>
+        </a>
+      
+      <div class="category-collapse collapse " id="collapse-4409663a36469b117636f56d7ea5d953"
+           role="tabpanel" aria-labelledby="heading-4409663a36469b117636f56d7ea5d953">
+        
+        
+          
+  <div class="category-post-list">
+    
     
       
       
@@ -709,93 +789,6 @@
            class="list-group-item list-group-item-action
            ">
           <span class="category-post">22年8~9月读书摘抄</span>
-        </a>
-      
-    
-  </div>
-
-        
-      </div>
-    </div>
-  
-    
-    
-    
-    <div class="category row nomargin-x">
-      <a class="category-item collapsed
-          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="新体验"
-        id="heading-1131403bd7676ba2b444843d601c4683" role="tab" data-toggle="collapse" href="#collapse-1131403bd7676ba2b444843d601c4683"
-        aria-expanded="false"
-      >
-        新体验
-        <span class="list-group-count"></span>
-        <i class="iconfont icon-arrowright"></i>
-      </a>
-      
-        <a href="/categories/%E6%96%B0%E4%BD%93%E9%AA%8C/" class="category-count col-2 col-md-1 col-xm-1">
-          <i class="iconfont icon-articles"></i>
-          <span>6</span>
-        </a>
-      
-      <div class="category-collapse collapse " id="collapse-1131403bd7676ba2b444843d601c4683"
-           role="tabpanel" aria-labelledby="heading-1131403bd7676ba2b444843d601c4683">
-        
-        
-          
-  <div class="category-post-list">
-    
-    
-      
-      
-        <a href="/posts/19131/" title="横店一日游"
-           class="list-group-item list-group-item-action
-           ">
-          <span class="category-post">横店一日游</span>
-        </a>
-      
-    
-      
-      
-        <a href="/posts/40031/" title="杭州余杭基层调研"
-           class="list-group-item list-group-item-action
-           ">
-          <span class="category-post">杭州余杭基层调研</span>
-        </a>
-      
-    
-      
-      
-        <a href="/posts/1375/" title="夜店一探"
-           class="list-group-item list-group-item-action
-           ">
-          <span class="category-post">夜店一探</span>
-        </a>
-      
-    
-      
-      
-        <a href="/posts/56211/" title="记在北京的第一秋"
-           class="list-group-item list-group-item-action
-           ">
-          <span class="category-post">记在北京的第一秋</span>
-        </a>
-      
-    
-      
-      
-        <a href="/posts/3736/" title="北上"
-           class="list-group-item list-group-item-action
-           ">
-          <span class="category-post">北上</span>
-        </a>
-      
-    
-      
-      
-        <a href="/posts/61011/" title="工创赛记录"
-           class="list-group-item list-group-item-action
-           ">
-          <span class="category-post">工创赛记录</span>
         </a>
       
     
@@ -890,7 +883,7 @@
       
         <a href="/categories/%E5%AD%A6%E4%B9%A0/" class="category-count col-2 col-md-1 col-xm-1">
           <i class="iconfont icon-articles"></i>
-          <span>3</span>
+          <span>4</span>
         </a>
       
       <div class="category-collapse collapse " id="collapse-4ef520d6cd20ba4a727af08e17e4939e"
@@ -900,6 +893,15 @@
           
   <div class="category-post-list">
     
+    
+      
+      
+        <a href="/posts/40031/" title="杭州余杭基层调研"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">杭州余杭基层调研</span>
+        </a>
+      
     
       
       
@@ -925,6 +927,66 @@
            class="list-group-item list-group-item-action
            ">
           <span class="category-post">简单记录一下本博客的搭建过程</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category row nomargin-x">
+      <a class="category-item collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="读书"
+        id="heading-a25661f0fb2a8205e2ed2a41411a31b4" role="tab" data-toggle="collapse" href="#collapse-a25661f0fb2a8205e2ed2a41411a31b4"
+        aria-expanded="false"
+      >
+        读书
+        <span class="list-group-count"></span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+        <a href="/categories/%E8%AF%BB%E4%B9%A6/" class="category-count col-2 col-md-1 col-xm-1">
+          <i class="iconfont icon-articles"></i>
+          <span>3</span>
+        </a>
+      
+      <div class="category-collapse collapse " id="collapse-a25661f0fb2a8205e2ed2a41411a31b4"
+           role="tabpanel" aria-labelledby="heading-a25661f0fb2a8205e2ed2a41411a31b4">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/posts/20521/" title="靖国神社、神风特攻队与被压缩的生死选择"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">靖国神社、神风特攻队与被压缩的生死选择</span>
+        </a>
+      
+    
+      
+      
+        <a href="/posts/32568/" title="天皇是怎样被放到日本中央的：明治国家与“日本人”的制造"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">天皇是怎样被放到日本中央的：明治国家与“日本人”的制造</span>
+        </a>
+      
+    
+      
+      
+        <a href="/posts/23944/" title="樱花与日本：一朵花如何成为一个国家"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">樱花与日本：一朵花如何成为一个国家</span>
         </a>
       
     
@@ -1039,6 +1101,7 @@
   <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
   <script>
     (function (window, document) {
+      
       var typing = Fluid.plugins.typing;
       var subtitle = document.getElementById('subtitle');
       if (!subtitle || !typing) {

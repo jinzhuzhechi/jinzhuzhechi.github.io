@@ -65,6 +65,7 @@
 <link rel="stylesheet" href="/css/blogdrop-layout.css">
 <link rel="stylesheet" href="/css/blogdrop-sections.css">
 <link rel="stylesheet" href="/css/blogdrop-archive.css">
+<link rel="stylesheet" href="/css/blogdrop-home.css">
 <link rel="stylesheet" href="/css/blogdrop-theme.css">
 
 
@@ -72,7 +73,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"jinzhuzhechi.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#cc4e2c","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":false,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":null,"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null},"gtag":null,"woyaola":null,"cnzz":null},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"jinzhuzhechi.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":65,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#cc4e2c","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":false,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":null,"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null},"gtag":null,"woyaola":null,"cnzz":null},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -159,6 +160,18 @@
               <a class="nav-link" href="/essay/" target="_self">
                 <i class="iconfont icon-articles"></i>
                 <span>杂谈</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/reading/" target="_self">
+                <i class="iconfont icon-books"></i>
+                <span>书摘</span>
               </a>
             </li>
           
@@ -260,6 +273,20 @@
           
           
             <div class="col-4 mobile-grid-cell">
+              <a href="/reading/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-books"></i>
+                  <span>书摘</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
               <a href="/archives/" target="_self">
                 <div class="mobile-grid-item">
                   <i class="iconfont icon-archive-fill"></i>
@@ -317,11 +344,29 @@
   <div class="full-bg-img">
     <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
       <div class="banner-text text-center fade-in-up">
-        <div class="h2">
-          
-            <span id="subtitle" data-typed-text="Welcome to my blog"></span>
-          
-        </div>
+        
+          <div class="h2 bd-slogan-multi">
+            
+              <div class="bd-slogan-row">
+                
+                  <span class="bd-slogan-line" id="subtitle-0" data-typed-text="泪亦不能为之堕，心亦不能为之哀"></span>
+                
+              </div>
+            
+              <div class="bd-slogan-row">
+                
+                  <span class="bd-slogan-line" id="subtitle-1" data-typed-text="清风朗月不用一钱买，玉山自倒非人推"></span>
+                
+              </div>
+            
+              <div class="bd-slogan-row">
+                
+                  <span class="bd-slogan-line" id="subtitle-2" data-typed-text="于此存放一点生活碎片，欢迎来玩"></span>
+                
+              </div>
+            
+          </div>
+        
 
         
       </div>
@@ -354,405 +399,384 @@
 
 <h1 style="display: none">jinzhuzhechi</h1>
 
+<div class="bd-home">
+  <!-- 第一区：新墨 -->
+  <section class="bd-home-block" aria-labelledby="bd-home-recent-heading">
+    <header class="bd-home-head">
+      <div class="bd-home-head-left">
+        <h2 class="bd-home-title" id="bd-home-recent-heading">新墨</h2>
+      </div>
+      <a class="bd-home-more" href="/archives/">→ 归档</a>
+    </header>
 
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-          <i class="index-pin iconfont icon-top" title="置顶"></i>
-        
-        <a href="/posts/58659/" target="_self">
-          26年十月杂记
-        </a>
-      </h2>
-
+    <div class="bd-home-recent-list">
       
-      <a class="index-excerpt index-excerpt__noimg" href="/posts/58659/" target="_self">
-        <div class="index-excerpt-body"><p class="bd-indent">Citywalk。推荐一条我自己结合xhs推荐探出来的city walk路线：牛街；输入胡同；法源寺；烂漫胡同；南半截胡同；中海大吉巷；自行车过渡；琉璃厂；杨梅竹歇街。可以自由组合或者取其中的一部分耍起，全都走完会稍有强度。一路上咖啡馆、酒馆、文创店等各色小店有不少让人眼前一亮，而且除了杨梅竹歇街沿路都不致特别喧嚷，走走蛮开心的。（特别点名琉璃厂的荣宝斋，做传统字画生意的老店，逛一逛挺涨见识的，琉璃厂还一家糖葫芦非常之美味）</p></div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2026-11-02 14:40" pubdate>
-              2026-11-02
-            </time>
-          </div>
         
         
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
+        <article class="bd-home-recent-card">
+          <h3 class="bd-home-recent-title">
+            <a href="/posts/31027/" target="_self">重庆行</a>
+          </h3>
+          
+            <a class="index-excerpt index-excerpt__noimg bd-home-recent-excerpt" href="/posts/31027/" target="_self">
+              <div class="index-excerpt-body"><p class="bd-indent">没曾想，再见长江水，我会湿润了眼眶。 坐在车上跨越长江大桥的时候，我苦苦思索，才追忆起上一次见到长江还是大四的时候约友人在江边散步，已经是一年半载以前。不过追忆什么的也只是一霎的事，还是打起精神享受眼前的重庆！  对一个城市的印象由在这里第一个见到的人决定。负责接待的老师也太热情了噻，以至于让山城也变得如此鲜明美丽。</p></div>
+            </a>
+          
+          <div class="bd-home-meta">
+            <time datetime="2026-12-03">2026-12-03</time>
             
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/%E6%9C%88%E5%BA%A6%E6%9D%82%E8%AE%B0/" class="category-chain-item">月度杂记</a>
-  
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
+              <span class="bd-home-pill">岁月</span>
             
-              <a href="/tags/%E5%8C%97%E4%BA%AC/">#北京</a>
             
-              <a href="/tags/%E8%A7%82%E6%BC%94/">#观演</a>
+              
+                <span class="bd-home-cat">游记</span>
+              
             
-              <a href="/tags/Citywalk/">#Citywalk</a>
+            
+              <span class="bd-home-tags">
+                
+                  <a href="/tags/Citywalk/">#Citywalk</a>
+                
+                  <a href="/tags/%E6%95%A3%E6%96%87/">#散文</a>
+                
+              </span>
             
           </div>
+        </article>
+      
+        
+        
+        <article class="bd-home-recent-card">
+          <h3 class="bd-home-recent-title">
+            <a href="/posts/42383/" target="_self">26年十一月杂记</a>
+          </h3>
+          
+            <a class="index-excerpt index-excerpt__noimg bd-home-recent-excerpt" href="/posts/42383/" target="_self">
+              <div class="index-excerpt-body"><p class="bd-indent">各种体验交织的11月 月中的时候，我参加了妹妹初中的第一次家长会，颇看到一些东西。主要是信息化手段的全面接入带来的一些变化。 电子化和自动化的阅卷自不必多说，降本增效，把老师从重复劳动中解放出来，把精力投入到别的地方去，我本来是很能理解的，但是“用机器识别倒逼规范书写”，“同学们自己批改对细节错误印象更深”这样的理由被堂而皇之地讲出来，还是让我忍俊不禁。</p></div>
+            </a>
+          
+          <div class="bd-home-meta">
+            <time datetime="2026-12-01">2026-12-01</time>
+            
+              <span class="bd-home-pill">岁月</span>
+            
+            
+              
+                <span class="bd-home-cat">月度杂记</span>
+              
+            
+            
+              <span class="bd-home-tags">
+                
+                  <a href="/tags/%E6%9D%82/">#杂</a>
+                
+              </span>
+            
+          </div>
+        </article>
+      
+        
+        
+        <article class="bd-home-recent-card">
+          <h3 class="bd-home-recent-title">
+            <a href="/posts/58659/" target="_self">26年十月杂记</a>
+          </h3>
+          
+            <a class="index-excerpt index-excerpt__noimg bd-home-recent-excerpt" href="/posts/58659/" target="_self">
+              <div class="index-excerpt-body"><p class="bd-indent">Citywalk。推荐一条我自己结合xhs推荐探出来的city walk路线：牛街；输入胡同；法源寺；烂漫胡同；南半截胡同；中海大吉巷；自行车过渡；琉璃厂；杨梅竹歇街。可以自由组合或者取其中的一部分耍起，全都走完会稍有强度。一路上咖啡馆、酒馆、文创店等各色小店有不少让人眼前一亮，而且除了杨梅竹歇街沿路都不致特别喧嚷，走走蛮开心的。（特别点名琉璃厂的荣宝斋，做传统字画生意的老店，逛一逛挺涨见识的，琉璃厂还一家糖葫芦非常之美味）</p></div>
+            </a>
+          
+          <div class="bd-home-meta">
+            <time datetime="2026-11-02">2026-11-02</time>
+            
+              <span class="bd-home-pill">岁月</span>
+            
+            
+              
+                <span class="bd-home-cat">月度杂记</span>
+              
+            
+            
+              <span class="bd-home-tags">
+                
+                  <a href="/tags/%E5%8C%97%E4%BA%AC/">#北京</a>
+                
+                  <a href="/tags/Citywalk/">#Citywalk</a>
+                
+                  <a href="/tags/%E8%A7%82%E6%BC%94/">#观演</a>
+                
+              </span>
+            
+          </div>
+        </article>
+      
+    </div>
+  </section>
+
+  <!-- 第二区：压卷 -->
+  
+    <section class="bd-home-block" aria-labelledby="bd-home-featured-heading">
+      <header class="bd-home-head">
+        <div class="bd-home-head-left">
+          <h2 class="bd-home-title" id="bd-home-featured-heading">压卷</h2>
+        </div>
+        <span class="bd-home-head-note">共 5 篇</span>
+      </header>
+
+      <div class="bd-home-featured-grid">
+        
+          
+          
+          <a class="bd-home-featured-card is-lead"
+             href="/posts/57805/" target="_self">
+            <div class="bd-home-featured-top">
+              <h3 class="bd-home-featured-title">
+                <i class="iconfont icon-top bd-home-pin" aria-hidden="true"></i>
+                <span>乙巳年总结</span>
+              </h3>
+            </div>
+            
+              <p class="bd-home-featured-excerpt">坐在宽敞明亮的书房里，敲下乙巳年总结的第一行。翻阅记忆中过去一年种种经历，再从心里把一些埋藏好的感受翻出来细细再品。 一些感受 今年是有大变化的，我离开了生活二十年的武汉，来到了新城市北京，上了新学校，进入了研究生新阶段…</p>
+            
+            <div class="bd-home-featured-foot">
+              <time datetime="2026-02-15">26.02.15</time>
+              
+                
+                  <span class="bd-home-pill">年终总结</span>
+                
+              
+            </div>
+          </a>
+        
+          
+          
+          <a class="bd-home-featured-card"
+             href="/posts/48898/" target="_self">
+            <div class="bd-home-featured-top">
+              <h3 class="bd-home-featured-title">
+                <i class="iconfont icon-top bd-home-pin" aria-hidden="true"></i>
+                <span>宁夏游记</span>
+              </h3>
+            </div>
+            
+              <p class="bd-home-featured-excerpt">在飞机上往下看，银川是突然出现的绿洲。 生命与文明就这样静静地依偎在黄河的臂弯里 鼓楼 晚上宿在了银川鼓楼附近，旁边有老城区的商业街，作为晚饭后…</p>
+            
+            <div class="bd-home-featured-foot">
+              <time datetime="2026-09-01">26.09.01</time>
+              
+                
+                  <span class="bd-home-pill">游记</span>
+                
+              
+            </div>
+          </a>
+        
+          
+          
+          <a class="bd-home-featured-card"
+             href="/posts/56211/" target="_self">
+            <div class="bd-home-featured-top">
+              <h3 class="bd-home-featured-title">
+                <i class="iconfont icon-top bd-home-pin" aria-hidden="true"></i>
+                <span>记在北京的第一秋</span>
+              </h3>
+            </div>
+            
+              <p class="bd-home-featured-excerpt">高中语文学郁达夫《故都的秋》那会，只“总要想起陶然亭的芦花，钓鱼台的柳影，西山的虫唱，玉泉的夜月，潭柘寺的钟声”这么一句，就让我对北京的秋天有一…</p>
+            
+            <div class="bd-home-featured-foot">
+              <time datetime="2025-12-01">25.12.01</time>
+              
+                
+                  <span class="bd-home-pill">新体验</span>
+                
+              
+            </div>
+          </a>
+        
+          
+          
+          <a class="bd-home-featured-card"
+             href="/posts/28068/" target="_self">
+            <div class="bd-home-featured-top">
+              <h3 class="bd-home-featured-title">
+                <i class="iconfont icon-top bd-home-pin" aria-hidden="true"></i>
+                <span>哥本哈根见闻</span>
+              </h3>
+            </div>
+            
+              <p class="bd-home-featured-excerpt">哥本哈根见闻 建筑 这是我最喜欢的部分，丹麦的建筑一簇一簇的各不相同，用色都极大胆。这种差异会让通勤时一直看着窗外也并不无聊。与之作比，国内的绝…</p>
+            
+            <div class="bd-home-featured-foot">
+              <time datetime="2026-06-02">26.06.02</time>
+              
+                
+                  <span class="bd-home-pill">游记</span>
+                
+              
+            </div>
+          </a>
+        
+          
+          
+          <a class="bd-home-featured-card"
+             href="/posts/23944/" target="_self">
+            <div class="bd-home-featured-top">
+              <h3 class="bd-home-featured-title">
+                <i class="iconfont icon-top bd-home-pin" aria-hidden="true"></i>
+                <span>樱花与日本：一朵花如何成为一个国家</span>
+              </h3>
+            </div>
+            
+              <p class="bd-home-featured-excerpt">说起日本，很多人会联想到樱花。我们甚至习惯把日本叫作“樱花国”，仿佛这种花从一开始就属于日本，也天然带着某种“日本性”。 事情没有这么顺理成章，…</p>
+            
+            <div class="bd-home-featured-foot">
+              <time datetime="2026-08-16">26.08.16</time>
+              
+                
+                  <span class="bd-home-pill">读书</span>
+                
+              
+            </div>
+          </a>
         
       </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-          <i class="index-pin iconfont icon-top" title="置顶"></i>
-        
-        <a href="/posts/57805/" target="_self">
-          乙巳年总结
-        </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/posts/57805/" target="_self">
-        <div class="index-excerpt-body"><p class="bd-indent">坐在宽敞明亮的书房里，敲下乙巳年总结的第一行。翻阅记忆中过去一年种种经历，再从心里把一些埋藏好的感受翻出来细细再品。 今年是有大变化的，我离开了生活二十年的武汉，来到了新城市北京，上了新学校，进入了研究生新阶段。 挺喜欢北京的气候，四季分明，天高而少云，干燥清爽。不喜欢这里的食物，枯燥无聊，下馆子的价格微妙的卡在预期上限而味道又卡在下限，吃一顿亏一顿的感觉使得吃东西除开金钱成本还需要额外的决策成本。对北京的娱乐不抱期待，通勤成本杀死了几乎所有的校外娱乐，来北京半年了几乎没有出过昌平与海淀……但还是很喜欢北京，它依旧高居喜爱城市top2<br>
-</p></div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2026-02-15 15:30" pubdate>
-              2026-02-15
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/" class="category-chain-item">年终总结</a>
-  
+    </section>
   
 
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/%E5%8C%97%E4%BA%AC/">#北京</a>
-            
-              <a href="/tags/%E4%BA%BA%E9%99%85/">#人际</a>
-            
-              <a href="/tags/%E8%87%AA%E6%88%91%E5%8F%8D%E6%80%9D/">#自我反思</a>
-            
-              <a href="/tags/%E5%A4%8D%E7%9B%98/">#复盘</a>
-            
-          </div>
-        
+  <!-- 第三区：分帙（岁月 · 杂谈 · 书摘） -->
+  <section class="bd-home-block bd-home-block-last" aria-labelledby="bd-home-sections-heading">
+    <header class="bd-home-head">
+      <div class="bd-home-head-left">
+        <h2 class="bd-home-title" id="bd-home-sections-heading">分帙</h2>
       </div>
-    </article>
-  </div>
+    </header>
 
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-          <i class="index-pin iconfont icon-top" title="置顶"></i>
-        
-        <a href="/posts/48898/" target="_self">
-          宁夏游记
-        </a>
-      </h2>
-
+    <div class="bd-home-columns">
       
-      <a class="index-excerpt index-excerpt__noimg" href="/posts/48898/" target="_self">
-        <div class="index-excerpt-body"><p class="bd-indent">在飞机上往下看，银川是突然出现的绿洲。 生命与文明就这样静静地依偎在黄河的臂弯里 晚上宿在了银川鼓楼附近，旁边有老城区的商业街，作为晚饭后的消遣，逛上一逛。 在还没有往里进的时候，喧嚷的人声就已经撞了过来。大街的入口处是形形色色的手机直播，唠嗑的，唱歌的（呕哑嘲哳难为听，没有一句在调上），跳舞的，从银川鼓楼上传到网络。而再往里走，于我是曾只在网络上才能看到的各种小摊小贩就走进了现实，古风摇，丢瓶子保龄，手写1～300数字，手工辣条，批发小商品……五光十色的，信息逐渐令大脑进入过载，陷入一种无端的亢奋。</p></div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2026-09-01 10:45" pubdate>
-              2026-09-01
-            </time>
+        <div class="bd-home-col">
+          <div class="bd-home-col-head">
+            <a class="bd-home-col-title" href="/monthly/">岁月</a>
+            <span class="bd-home-col-count">57 篇</span>
           </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
+          <p class="bd-home-col-desc">月记 · 游记 · 新体验</p>
+          <ul class="bd-home-col-list">
             
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/%E6%B8%B8%E8%AE%B0/" class="category-chain-item">游记</a>
-  
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
+              <li>
+                <a class="bd-home-col-item" href="/posts/31027/" target="_self">
+                  <span class="bd-home-col-item-title">重庆行</span>
+                  <time datetime="2026-12-03">26.12</time>
+                </a>
+              </li>
             
-              <a href="/tags/%E7%A4%BE%E4%BC%9A%E8%A7%82%E5%AF%9F/">#社会观察</a>
+              <li>
+                <a class="bd-home-col-item" href="/posts/42383/" target="_self">
+                  <span class="bd-home-col-item-title">26年十一月杂记</span>
+                  <time datetime="2026-12-01">26.12</time>
+                </a>
+              </li>
             
-              <a href="/tags/%E6%88%B7%E5%A4%96/">#户外</a>
+              <li>
+                <a class="bd-home-col-item" href="/posts/58659/" target="_self">
+                  <span class="bd-home-col-item-title">26年十月杂记</span>
+                  <time datetime="2026-11-02">26.11</time>
+                </a>
+              </li>
             
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-          <i class="index-pin iconfont icon-top" title="置顶"></i>
-        
-        <a href="/posts/56211/" target="_self">
-          记在北京的第一秋
-        </a>
-      </h2>
-
+              <li>
+                <a class="bd-home-col-item" href="/posts/48898/" target="_self">
+                  <span class="bd-home-col-item-title">宁夏游记</span>
+                  <time datetime="2026-09-01">26.09</time>
+                </a>
+              </li>
+            
+          </ul>
+          <a class="bd-home-col-all" href="/monthly/">→ 岁月</a>
+        </div>
       
-      <a class="index-excerpt index-excerpt__noimg" href="/posts/56211/" target="_self">
-        <div class="index-excerpt-body"><p class="bd-indent">高中语文学郁达夫《故都的秋》那会，只“总要想起陶然亭的芦花，钓鱼台的柳影，西山的虫唱，玉泉的夜月，潭柘寺的钟声”这么一句，就让我对北京的秋天有一种莫名的向往。经过亲身这么一待，我确信我已然爱上了它。<br>
-北京的秋天起初是温柔的，微风拂去最后一丝暑意，把天吹得高高的、透透的，把芦苇吹得饱满，把银杏吹得金黄。这个时节，走在阳光正好的校园里，轻易把压力从繁重的生活中抽离出来，揉进秋风里丢去。<br>
-专程去了潭柘寺，没听到期待已久的钟声，但遇上了一场银杏雨，纷纷的树叶迷离，把秋散落在每一个来祈福的善客肩头。还有红透的枫叶片片，微微摇曳着把影子投下，撒成一墙斑驳。<br>
-骤然的一夜呼啸，变了人间。宿舍楼下，马路沿边的树们，昨日梢头还挂满枝叶，今日便一派萧然气象。有的树，叶已落尽，开始为明年春天积蓄能量。有的树，尚存依稀的树叶几簇，反倒显出几分疏朗出尘的气质来。路上的行人，把衣服再裹了一裹，痛骂几句，哆哆嗦嗦的往教室去了。<br>
-我要赞美这里的日暮。虽然不曾有时间完整的欣赏过，但每日不定点从食堂到宿舍的短短几分钟，我遇见过澄净的天空从透蓝到金黄到微红再到淡粉，到最后从一抹淡淡的紫意里坠入黑夜，留下盈盈的月亮一弯。每一个瞬间都令我为之着迷。<br>
-</p></div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-12-01 09:03" pubdate>
-              2025-12-01
-            </time>
+        <div class="bd-home-col">
+          <div class="bd-home-col-head">
+            <a class="bd-home-col-title" href="/essay/">杂谈</a>
+            <span class="bd-home-col-count">7 篇</span>
           </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
+          <p class="bd-home-col-desc">读书随笔 · 学习梳理</p>
+          <ul class="bd-home-col-list">
             
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/%E6%96%B0%E4%BD%93%E9%AA%8C/" class="category-chain-item">新体验</a>
-  
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
+              <li>
+                <a class="bd-home-col-item" href="/posts/20521/" target="_self">
+                  <span class="bd-home-col-item-title">靖国神社、神风特攻队与被压缩的生死选择</span>
+                  <time datetime="2026-08-16">26.08</time>
+                </a>
+              </li>
             
-              <a href="/tags/%E5%8C%97%E4%BA%AC/">#北京</a>
+              <li>
+                <a class="bd-home-col-item" href="/posts/32568/" target="_self">
+                  <span class="bd-home-col-item-title">天皇是怎样被放到日本中央的：明治国家与“日本人”的制造</span>
+                  <time datetime="2026-08-16">26.08</time>
+                </a>
+              </li>
             
-              <a href="/tags/%E6%88%B7%E5%A4%96/">#户外</a>
+              <li>
+                <a class="bd-home-col-item" href="/posts/23944/" target="_self">
+                  <span class="bd-home-col-item-title">樱花与日本：一朵花如何成为一个国家</span>
+                  <time datetime="2026-08-16">26.08</time>
+                </a>
+              </li>
             
-              <a href="/tags/%E6%95%A3%E6%96%87/">#散文</a>
+              <li>
+                <a class="bd-home-col-item" href="/posts/40031/" target="_self">
+                  <span class="bd-home-col-item-title">杭州余杭基层调研</span>
+                  <time datetime="2026-01-30">26.01</time>
+                </a>
+              </li>
             
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-          <i class="index-pin iconfont icon-top" title="置顶"></i>
-        
-        <a href="/posts/28068/" target="_self">
-          哥本哈根见闻
-        </a>
-      </h2>
-
+          </ul>
+          <a class="bd-home-col-all" href="/essay/">→ 杂谈</a>
+        </div>
       
-      <a class="index-excerpt index-excerpt__noimg" href="/posts/28068/" target="_self">
-        <div class="index-excerpt-body"><p class="bd-indent">这是我最喜欢的部分，丹麦的建筑一簇一簇的各不相同，用色都极大胆。这种差异会让通勤时一直看着窗外也并不无聊。与之作比，国内的绝大多数建筑都十分神似，以至于即使有很多细节不同，但都见之即忘。这可能是由于中国的城市建筑都是在四十年内生长出来的，易建，好住，容积大是优先级更高的事，设计的优先级得往后放。而外国的建筑是几百年时光里慢慢积攒出来的，带上了各个时代的特征，会好看一些也正常。当然，还有一个原因是这边的建筑都不超过六层，可以一眼装下，不必上下打量，并不使观者仰视，亲切感也是一大加分项。<br>
-</p></div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2026-06-02 21:53" pubdate>
-              2026-06-02
-            </time>
+        <div class="bd-home-col">
+          <div class="bd-home-col-head">
+            <a class="bd-home-col-title" href="/reading/">书摘</a>
+            <span class="bd-home-col-count">5 篇</span>
           </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
+          <p class="bd-home-col-desc">读书笔记 · 摘抄备忘</p>
+          <ul class="bd-home-col-list">
             
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/%E6%B8%B8%E8%AE%B0/" class="category-chain-item">游记</a>
-  
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
+              <li>
+                <a class="bd-home-col-item" href="/posts/7530/" target="_self">
+                  <span class="bd-home-col-item-title">22年小点合集</span>
+                  <time datetime="2024-07-20">24.07</time>
+                </a>
+              </li>
             
-              <a href="/tags/%E7%A4%BE%E4%BC%9A%E8%A7%82%E5%AF%9F/">#社会观察</a>
+              <li>
+                <a class="bd-home-col-item" href="/posts/34457/" target="_self">
+                  <span class="bd-home-col-item-title">23上半年读书摘录</span>
+                  <time datetime="2023-07-02">23.07</time>
+                </a>
+              </li>
             
-              <a href="/tags/Citywalk/">#Citywalk</a>
+              <li>
+                <a class="bd-home-col-item" href="/posts/50696/" target="_self">
+                  <span class="bd-home-col-item-title">烟霞里</span>
+                  <time datetime="2023-07-02">23.07</time>
+                </a>
+              </li>
             
-              <a href="/tags/%E6%B5%B7%E5%A4%96/">#海外</a>
+              <li>
+                <a class="bd-home-col-item" href="/posts/32682/" target="_self">
+                  <span class="bd-home-col-item-title">跨越边界的社区</span>
+                  <time datetime="2022-11-21">22.11</time>
+                </a>
+              </li>
             
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-          <i class="index-pin iconfont icon-top" title="置顶"></i>
-        
-        <a href="/posts/23944/" target="_self">
-          樱花与日本：一朵花如何成为一个国家
-        </a>
-      </h2>
-
+          </ul>
+          <a class="bd-home-col-all" href="/reading/">→ 书摘</a>
+        </div>
       
-      <a class="index-excerpt index-excerpt__noimg" href="/posts/23944/" target="_self">
-        <div class="index-excerpt-body"><p class="bd-indent">说起日本，很多人会联想到樱花。我们甚至习惯把日本叫作“樱花国”，仿佛这种花从一开始就属于日本，也天然带着某种“日本性”。 事情没有这么顺理成章，樱花和日本的关系，也远远没有这么简单。 首先，樱花并非日本独有，东亚许多地方都有野生樱属植物。其次，它被赋予的诸多“品格”——樱花开得灿烂，落得迅速，所以象征日本人对短暂之美的珍惜，也象征武士在最盛大的时刻从容赴死。这也不是从古至今都有这样的意涵。我们今天熟悉的说法——是许多次历史演变叠加后的结果。</p></div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2026-08-16 21:26" pubdate>
-              2026-08-16
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/%E8%AF%BB%E4%B9%A6/" class="category-chain-item">读书</a>
-  
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/%E7%A4%BE%E4%BC%9A%E8%A7%82%E5%AF%9F/">#社会观察</a>
-            
-              <a href="/tags/%E5%8E%86%E5%8F%B2/">#历史</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-
-
-
+    </div>
+  </section>
+</div>
 
               </div>
             </div>
@@ -856,6 +880,12 @@
   <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
   <script>
     (function (window, document) {
+      
+        if (Fluid.plugins.typingMulti) {
+          Fluid.plugins.typingMulti(["泪亦不能为之堕，心亦不能为之哀","清风朗月不用一钱买，玉山自倒非人推","于此存放一点生活碎片，欢迎来玩"]);
+        }
+        return;
+      
       var typing = Fluid.plugins.typing;
       var subtitle = document.getElementById('subtitle');
       if (!subtitle || !typing) {

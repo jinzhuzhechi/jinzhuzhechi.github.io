@@ -76,15 +76,15 @@ body {
    ------------------------------------------------------------ */
 #board .markdown-body:not(.bd-section-intro) {
   font-family: var(--bd-font-serif);
-  font-size: 20px;
-  line-height: 1.58;
+  font-size: 21.5px;
+  line-height: 1.6;
   letter-spacing: 0.015em;
   color: var(--post-text-color);
 }
 
 #board .markdown-body:not(.bd-section-intro) p {
-  margin: 0 0 0.55em;
-  line-height: 1.58;
+  margin: 0 0 0.58em;
+  line-height: 1.6;
 }
 
 #board .markdown-body:not(.bd-section-intro) > p:first-child {
@@ -293,36 +293,40 @@ body {
 
 /* 首页卡片：楷体视觉字面偏小，摘要与标题略微放大以保持舒适阅读 */
 .index-header {
-  font-size: 1.6rem;
+  font-size: 1.65rem;
   line-height: 1.38;
   letter-spacing: 0.01em;
 }
 
 .index-excerpt {
-  font-size: 1.05rem;
-  height: calc(1.62rem * 3);
+  font-size: 1.08rem;
+  height: calc(1.68rem * 3);
 }
 
 .index-excerpt__noimg {
   height: auto;
-  max-height: calc(1.62rem * 3);
+  max-height: calc(1.68rem * 3);
 }
 
 .index-excerpt > div,
 .index-excerpt > .index-excerpt-body,
 .index-excerpt .index-excerpt-body,
 .index-excerpt-body > p {
-  line-height: 1.62rem;
+  line-height: 1.68rem;
 }
 
 .index-btm {
-  font-size: 0.92rem;
+  font-size: 0.94rem;
 }
 
 /* 岁月 / 杂谈页：微调楷体字号 */
+.bd-section-stats {
+  font-size: 0.94rem;
+}
+
 .bd-section-intro {
-  font-size: 1.05rem;
-  line-height: 1.7;
+  font-size: 1.1rem;
+  line-height: 1.72;
   color: var(--bd-text-2);
 }
 
@@ -330,40 +334,72 @@ body {
   text-indent: 0;
 }
 
+.bd-year-nav a {
+  padding: 0.16rem 0.72rem;
+  font-size: 0.86rem;
+}
+
+.bd-year-count {
+  font-size: 0.86rem;
+}
+
 .bd-entry-title {
-  font-size: 1.2rem;
+  font-size: 1.24rem;
 }
 
 .bd-entry-excerpt {
-  font-size: 0.98rem;
-  line-height: 1.62;
+  font-size: 1.02rem;
+  line-height: 1.66;
+}
+
+.bd-badge {
+  padding: 0.08rem 0.56rem;
+  font-size: 0.8rem;
 }
 
 /* 归档页：微调楷体字号 */
 .bd-archive-title {
-  font-size: 1.08rem;
+  font-size: 1.1rem;
+}
+
+.bd-archive-date {
+  flex-basis: 4.6rem;
+  font-size: 0.88rem;
+}
+
+#bd-archive-time .bd-archive-date {
+  flex-basis: 3.5rem;
+}
+
+#bd-archive-category .bd-archive-date {
+  flex-basis: 4.6rem;
+  font-size: 0.88rem;
 }
 
 .bd-archive-count {
-  font-size: 1rem;
+  font-size: 1.02rem;
 }
 
 .bd-archive-tab {
-  font-size: 0.94rem;
+  font-size: 0.96rem;
+}
+
+.bd-archive-more summary {
+  font-size: 0.88rem;
 }
 
 /* 导航栏在楷体下略增字号，更清晰 */
 .navbar {
-  font-size: 0.96rem;
+  font-size: 1rem;
 }
 
 /* 侧边目录 */
 .tocbot-list a {
-  font-size: 1rem;
+  font-size: 1.02rem;
 }
 
 .tocbot-list ol a {
-  font-size: 0.92rem;
+  font-size: 0.94rem;
 }
 
 /* 移动端适配 */
@@ -374,23 +410,23 @@ body {
   }
 
   #board .markdown-body:not(.bd-section-intro) {
-    font-size: 18.5px;
+    font-size: 19.5px;
   }
 
   .index-header {
-    font-size: 1.35rem;
+    font-size: 1.4rem;
   }
 
   .index-excerpt {
-    font-size: 1rem;
-    max-height: calc(1.55rem * 3);
+    font-size: 1.02rem;
+    max-height: calc(1.6rem * 3);
   }
 
   .index-excerpt > div,
   .index-excerpt > .index-excerpt-body,
   .index-excerpt .index-excerpt-body,
   .index-excerpt-body > p {
-    line-height: 1.55rem;
+    line-height: 1.6rem;
   }
 }
 
@@ -401,6 +437,6 @@ body {
   }
 
   #board .markdown-body:not(.bd-section-intro) {
-    font-size: 18px;
+    font-size: 19px;
   }
 }
