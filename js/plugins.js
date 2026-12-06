@@ -25,8 +25,11 @@ Fluid.plugins = {
     if (subtitle) {
       subtitle.innerText = '';
     }
+    var ready = window.__bdBannerReady || Promise.resolve();
     jQuery(document).ready(function() {
-      typed.start();
+      ready.then(function() {
+        typed.start();
+      });
     });
   },
 
@@ -55,9 +58,12 @@ Fluid.plugins = {
       el.appendChild(frag);
     });
 
-    window.requestAnimationFrame(function() {
+    var ready = window.__bdBannerReady || Promise.resolve();
+    ready.then(function() {
       window.requestAnimationFrame(function() {
-        container.classList.add('is-revealed');
+        window.requestAnimationFrame(function() {
+          container.classList.add('is-revealed');
+        });
       });
     });
   },

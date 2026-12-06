@@ -11,6 +11,12 @@
   <link rel="apple-touch-icon" sizes="76x76" href="/img/page.png">
   <link rel="icon" href="/img/page.jpg">
   
+    
+      <link rel="preconnect" href="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com" crossorigin>
+    
+    <link rel="preload" as="image" href="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/202612061521-5558fad3dc34.webp" fetchpriority="high">
+  
+  
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
@@ -353,8 +359,11 @@
 
   
 
-<div id="banner" class="banner" parallax=true
-     style="background: url('/img/background.jpg') no-repeat center center; background-size: cover;">
+<div id="banner" class="banner" parallax=true data-banner-src="https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/202612061521-5558fad3dc34.webp">
+  
+    <div class="bd-banner-lqip" aria-hidden="true" style="background-image: url('data:image/webp;base64,UklGRmoBAABXRUJQVlA4IF4BAACwCACdASogACsAPtFQoUuoJKMhtVQMAQAaCWYAtRfU3Z7f0qYNfM3T6mFUL9QkcbLyT0t7OL/viN3H9M96/WFxFQaszXYCWKuv7jfJ7sAA/vqyQjawn+QdBMR94yvl7n+jnkheBF7qFJmkDhsocvhD/apoMZmSRS4Mb5Gdl9fNW+JFk59sEZDeAAzfTO+rzhaGg6+HTfb6XSDUgCuxxTOory1brwQ5nDz4z2xyTE3Auvo+jRvNoWR5M+/E99PF3J80WbNbdQicRHGDsr5WatlXSwSMFdGkGVu9PnbujHA0gf2Qxm7S+fAGyr7C10qGC9rs7faPrz4xJyKMXUN+ucNzhEEohMPaDMyF4BPQjhtltPxEm6NpwM6zTc3nzSWJYH3k6j3+zLnkmNGbgCF30ylts9aY8pNrQkKy3HLQrN+6adML3N/jX0zubeU0vp9038KLAMs0sJG1kNtg/AAAAA==')"></div>
+  
+  <div class="bd-banner-bg" aria-hidden="true" style="background-image: url('https://awuzhu-blog.oss-cn-beijing.aliyuncs.com/img/202612061521-5558fad3dc34.webp')"></div>
   <div class="full-bg-img">
     <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
       <div class="banner-text text-center fade-in-up">
@@ -423,7 +432,65 @@
   </div>
 </div>
 
+<script>
+  (function () {
+    var banner = document.getElementById('banner');
+    if (!banner) return;
+    var bgEl = banner.querySelector('.bd-banner-bg');
+    var src = banner.getAttribute('data-banner-src') || '';
+    
 
+    if (!src) {
+      banner.classList.add('is-banner-loaded', 'is-banner-instant');
+      window.__bdBannerReady = Promise.resolve();
+      return;
+    }
+
+    var settled = false;
+    var resolveReady;
+    window.__bdBannerReady = new Promise(function (resolve) {
+      resolveReady = resolve;
+    });
+
+    function finish(instant) {
+      if (settled) return;
+      settled = true;
+      if (instant) {
+        banner.classList.add('is-banner-instant');
+      }
+      banner.classList.add('is-banner-loaded');
+      resolveReady();
+    }
+
+    // 弱网兜底：最多等待 1.2s，确保文字不会在离线/慢网下卡死
+    var fallbackTimer = window.setTimeout(function () {
+      if (!settled) {
+        resolveReady();
+      }
+    }, 1200);
+
+    var img = new Image();
+    img.decoding = 'async';
+    img.onload = function () {
+      window.clearTimeout(fallbackTimer);
+      if (typeof img.decode === 'function') {
+        img.decode().then(function () { finish(false); }, function () { finish(false); });
+      } else {
+        finish(false);
+      }
+    };
+    img.onerror = function () {
+      window.clearTimeout(fallbackTimer);
+      finish(true);
+    };
+    img.src = src;
+
+    if (img.complete && img.naturalWidth > 0) {
+      window.clearTimeout(fallbackTimer);
+      finish(true);
+    }
+  })();
+</script>
 
 </div>
 
@@ -571,9 +638,9 @@
       
         <a href="/tags/%E8%87%AA%E6%88%91%E5%8F%8D%E6%80%9D/" class="print-no-link">#自我反思</a>
       
-        <a href="/tags/%E5%A4%8D%E7%9B%98/" class="print-no-link">#复盘</a>
-      
         <a href="/tags/%E5%AE%B6%E4%BA%BA/" class="print-no-link">#家人</a>
+      
+        <a href="/tags/%E5%A4%8D%E7%9B%98/" class="print-no-link">#复盘</a>
       
         <a href="/tags/%E4%BF%9D%E7%A0%94/" class="print-no-link">#保研</a>
       
