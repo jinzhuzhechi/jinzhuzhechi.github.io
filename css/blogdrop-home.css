@@ -470,20 +470,28 @@
 }
 
 .bd-home-col-all {
-  display: inline-block;
+  display: block;
   margin-top: auto;
   padding-top: 0.55rem;
   border-top: 1px dashed var(--line-color);
   color: var(--text-color);
   font-size: 1.05rem;
   line-height: 1.2;
-  transition: color 0.18s ease, transform 0.18s ease;
+  transition: color 0.18s ease;
+}
+
+.bd-home-col-all span {
+  display: inline-block;
+  transition: transform 0.18s ease;
 }
 
 .bd-home-col-all:hover {
   color: var(--post-link-color);
-  transform: translateX(4px);
   text-decoration: none;
+}
+
+.bd-home-col-all:hover span {
+  transform: translateX(4px);
 }
 
 /* 响应式 */
