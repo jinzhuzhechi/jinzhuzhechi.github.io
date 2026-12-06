@@ -474,13 +474,15 @@
   margin-top: auto;
   padding-top: 0.55rem;
   border-top: 1px dashed var(--line-color);
-  color: var(--post-link-color);
-  font-size: 0.86rem;
-  font-weight: 600;
+  color: var(--text-color);
+  font-size: 1.05rem;
+  line-height: 1.2;
+  transition: color 0.18s ease, transform 0.18s ease;
 }
 
 .bd-home-col-all:hover {
-  color: var(--link-hover-color);
+  color: var(--post-link-color);
+  transform: translateX(4px);
   text-decoration: none;
 }
 
