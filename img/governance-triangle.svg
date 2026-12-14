@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 620" width="880" height="620" role="img" aria-label="治理三角：刚性目标、刚性预算、刚性规则为三个顶点；行政发包、现代公司制治理、理性科层为三条边">
+  <g fill="none" stroke="#7c7c7c" stroke-width="2" stroke-linejoin="round">
+    <polygon points="440,150 170,500 710,500"/>
+    <circle cx="440" cy="150" r="4.5" fill="#7c7c7c" stroke="none"/>
+    <circle cx="170" cy="500" r="4.5" fill="#7c7c7c" stroke="none"/>
+    <circle cx="710" cy="500" r="4.5" fill="#7c7c7c" stroke="none"/>
+  </g>
+  <g fill="#6d6d6d" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" text-anchor="middle">
+    <text x="440" y="112">刚性目标</text>
+    <text x="228" y="268">行政发包</text>
+    <text x="650" y="268">现代公司制治理</text>
+    <text x="440" y="556">理性科层</text>
+    <text x="142" y="556">刚性预算</text>
+    <text x="738" y="556">刚性规则</text>
+  </g>
+</svg>
